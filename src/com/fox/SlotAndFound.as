@@ -29,7 +29,7 @@ class com.fox.SlotAndFound
 		DValSave = DistributedValue.Create("SlotAndFound_Save");
 		DValList = DistributedValue.Create("SlotAndFound_List");
 		DValDelete = DistributedValue.Create("SlotAndFound_Delete");
-		DValStorage = DistributedValue.Create("Storage_SlotAndFound");
+		DValStorage = DistributedValue.Create("SoundDebugWindowConfig");
 	}
 
 	public function Load()

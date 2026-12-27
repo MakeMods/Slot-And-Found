@@ -14,9 +14,6 @@ This should make the backups survive even if the items are moved between contain
 Saved layouts are stored in `%localappdata/Funcom/SWL/Prefs_3.xml`,  
 Prefs_3 is system wide, meaning they are accessible by all accounts on the computer.  
 Prefs_3 is also fairly portable, in case you need to move settings between computers.
-
-The mod is very lightweight and only gets loaded whenever you run one of the commands,  
-after executing the command the mod unloads itself again.  
 It should be safe to even uninstall the mod without losing the saved layouts.  
 
 ### Commands  
